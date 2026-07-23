@@ -1,0 +1,41 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.8.34001.637
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "ctoil", "ctoil.vcxproj", "{4485462A-2CB5-4AD3-B5EE-790D52650411}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "ctoil.tests", "..\ctoil.tests\ctoil.tests.vcxproj", "{AFCFEAA0-C519-41FB-86E7-0ECED24A2DD7}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4485462A-2CB5-4AD3-B5EE-790D52650411}.Debug|x64.ActiveCfg = Debug|x64
+		{4485462A-2CB5-4AD3-B5EE-790D52650411}.Debug|x64.Build.0 = Debug|x64
+		{4485462A-2CB5-4AD3-B5EE-790D52650411}.Debug|x86.ActiveCfg = Debug|Win32
+		{4485462A-2CB5-4AD3-B5EE-790D52650411}.Debug|x86.Build.0 = Debug|Win32
+		{4485462A-2CB5-4AD3-B5EE-790D52650411}.Release|x64.ActiveCfg = Release|x64
+		{4485462A-2CB5-4AD3-B5EE-790D52650411}.Release|x64.Build.0 = Release|x64
+		{4485462A-2CB5-4AD3-B5EE-790D52650411}.Release|x86.ActiveCfg = Release|Win32
+		{4485462A-2CB5-4AD3-B5EE-790D52650411}.Release|x86.Build.0 = Release|Win32
+		{AFCFEAA0-C519-41FB-86E7-0ECED24A2DD7}.Debug|x64.ActiveCfg = Debug|x64
+		{AFCFEAA0-C519-41FB-86E7-0ECED24A2DD7}.Debug|x64.Build.0 = Debug|x64
+		{AFCFEAA0-C519-41FB-86E7-0ECED24A2DD7}.Debug|x86.ActiveCfg = Debug|Win32
+		{AFCFEAA0-C519-41FB-86E7-0ECED24A2DD7}.Debug|x86.Build.0 = Debug|Win32
+		{AFCFEAA0-C519-41FB-86E7-0ECED24A2DD7}.Release|x64.ActiveCfg = Release|x64
+		{AFCFEAA0-C519-41FB-86E7-0ECED24A2DD7}.Release|x64.Build.0 = Release|x64
+		{AFCFEAA0-C519-41FB-86E7-0ECED24A2DD7}.Release|x86.ActiveCfg = Release|Win32
+		{AFCFEAA0-C519-41FB-86E7-0ECED24A2DD7}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7BEF2DA0-0048-416C-B5A4-27848D9EA702}
+	EndGlobalSection
+EndGlobal

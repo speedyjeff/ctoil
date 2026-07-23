@@ -1,0 +1,110 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="main.c" />
+    <ClCompile Include="keywords.c" />
+    <ClCompile Include="controlflow.c" />
+    <ClCompile Include="math.c" />
+    <ClCompile Include="operators.c" />
+    <ClCompile Include="expression_examples.c" />
+    <ClCompile Include="preprocessor_examples.c" />
+    <ClCompile Include="constants.c" />
+    <ClCompile Include="arrays.c" />
+    <ClCompile Include="asterisk.c" />
+    <ClCompile Include="..\ctoil\tokenizer.c">
+      <Filter>ctoil</Filter>
+    </ClCompile>
+    <ClCompile Include="types.c" />
+    <ClCompile Include="..\ctoil\expressions.c">
+      <Filter>ctoil</Filter>
+    </ClCompile>
+    <ClCompile Include="..\ctoil\list.c">
+      <Filter>ctoil</Filter>
+    </ClCompile>
+    <ClCompile Include="..\ctoil\partial_declaration.c">
+      <Filter>ctoil</Filter>
+    </ClCompile>
+    <ClCompile Include="..\ctoil\semanticizer.c">
+      <Filter>ctoil</Filter>
+    </ClCompile>
+    <ClCompile Include="..\ctoil\preprocessor.c">
+      <Filter>ctoil</Filter>
+    </ClCompile>
+    <ClCompile Include="functions.c" />
+    <ClCompile Include="..\ctoil\ast.c">
+      <Filter>ctoil</Filter>
+    </ClCompile>
+    <ClCompile Include="casts.c" />
+    <ClCompile Include="..\ctoil\emit\c\emit_c.c">
+      <Filter>ctoil</Filter>
+    </ClCompile>
+    <ClCompile Include="..\ctoil\emit\il\emit_il.c">
+      <Filter>ctoil</Filter>
+    </ClCompile>
+    <ClCompile Include="..\ctoil\emit\il\il_typeinfo.c">
+      <Filter>ctoil</Filter>
+    </ClCompile>
+    <ClCompile Include="..\ctoil\emit\il\standard_lib.c">
+      <Filter>ctoil</Filter>
+    </ClCompile>
+    <ClCompile Include="..\ctoil\malloc_tracked.c">
+      <Filter>ctoil</Filter>
+    </ClCompile>
+    <ClCompile Include="unsupported.c" />
+    <ClCompile Include="verify_c.c" />
+    <ClCompile Include="verify_il.c" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="ctoil">
+      <UniqueIdentifier>{da475fcb-03e9-41fc-aa7e-1a9b824b7e19}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\ctoil\tokenizer.h">
+      <Filter>ctoil</Filter>
+    </ClInclude>
+    <ClInclude Include="..\ctoil\tokens.h">
+      <Filter>ctoil</Filter>
+    </ClInclude>
+    <ClInclude Include="..\ctoil\expressions.h">
+      <Filter>ctoil</Filter>
+    </ClInclude>
+    <ClInclude Include="..\ctoil\list.h">
+      <Filter>ctoil</Filter>
+    </ClInclude>
+    <ClInclude Include="..\ctoil\partial_declaration.h">
+      <Filter>ctoil</Filter>
+    </ClInclude>
+    <ClInclude Include="..\ctoil\semanticizer.h">
+      <Filter>ctoil</Filter>
+    </ClInclude>
+    <ClInclude Include="..\ctoil\preprocessor.h">
+      <Filter>ctoil</Filter>
+    </ClInclude>
+    <ClInclude Include="..\ctoil\ast.h">
+      <Filter>ctoil</Filter>
+    </ClInclude>
+    <ClInclude Include="..\ctoil\emit\c\emit_c.h">
+      <Filter>ctoil</Filter>
+    </ClInclude>
+    <ClInclude Include="..\ctoil\emit\il\emit_il.h">
+      <Filter>ctoil</Filter>
+    </ClInclude>
+    <ClInclude Include="..\ctoil\emit\il\il_typeinfo.h">
+      <Filter>ctoil</Filter>
+    </ClInclude>
+    <ClInclude Include="..\ctoil\emit\il\standard_lib.h">
+      <Filter>ctoil</Filter>
+    </ClInclude>
+    <ClInclude Include="..\ctoil\malloc_tracked.h">
+      <Filter>ctoil</Filter>
+    </ClInclude>
+    <ClInclude Include="additional.h" />
+    <ClInclude Include="test_harness.h" />
+    <ClInclude Include="verify_c.h" />
+    <ClInclude Include="verify_il.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="additional.def" />
+  </ItemGroup>
+</Project>
