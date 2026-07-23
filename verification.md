@@ -555,7 +555,7 @@ int main() {
 ### Runtime Corpus Only
 
 ```
-.\src\ctoil\x64\Release\ctoil.tests.exe c:\Users\jeffschw\source\repos\ctoil\src\ctoil.tests\runtime\
+.\src\ctoil\x64\Release\ctoil.tests.exe src\ctoil.tests\runtime\
 ```
 
 ### Typical Output
